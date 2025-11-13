@@ -1,0 +1,242 @@
+/* 写公共的样式，比如网页的头部和底部 */
+
+/* 1. 版心 */
+.w {
+  width: 1240px;
+  margin: 0 auto;
+}
+
+/* 2. 快捷导航栏 */
+/* 快捷导航栏 */
+.shortcut {
+  height: 52px;
+  background-color: #333333;
+  color: #fff;
+  /* 文字颜色为什么没有显示, 因为继承的权重比不过base里设置的 */
+}
+
+/* 快捷导航栏的列表 */
+.shortcut ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 52px;
+}
+
+/* 快捷导航栏的列表项 */
+.shortcut ul li a {
+  color: #fff;
+}
+
+/* 快捷导航栏的列表项之间的分隔线 */
+.shortcut ul li.line {
+  width: 1px;
+  height: 12px;
+  background-color: #999999;
+  margin: 0 15px;
+}
+
+/* 快捷导航栏的列表项中的图标 */
+.shortcut ul li a i {
+  font-size: 18px;
+  margin-right: 4px;
+}
+
+/* 快捷导航栏的列表项中的文字颜色 */
+.shortcut ul li:first-child a {
+  /* 这里要准确到a才可以把第一个li的元素变成绿色 */
+  color: #5EB69C;
+}
+
+/* 快捷导航栏的列表项中的文字颜色 */
+.shortcut ul li a:hover {
+  color: #5EB69C;
+}
+
+
+/* 3. 头部 */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 132px;
+  /* background-color: pink; */
+
+}
+
+/* 3.1 logo */
+.logo {
+  width: 200px;
+  height: 88px;
+}
+
+.logo h1 {
+  width: 100%;
+  /* h1塞满 */
+  height: 100%;
+}
+
+.logo a {
+  display: block;
+  /* 为了让a标签可以点击, 必须要设置为块级元素 */
+  width: 100%;
+  height: 100%;
+  background: url(../images/logo.png) no-repeat;
+  text-indent: -999px;
+  /* 隐藏文字, 但是文字还在, 只是看不见 */
+  overflow: hidden;
+  /* 裁剪超出部分 */
+  background-color: #5EB69C;
+}
+
+/* 3.2 导航栏 */
+.nav {
+  display: flex;
+  gap: 48px;
+
+}
+
+.nav li a {
+  display: block;
+  height: 40px;
+  line-height: 40px;
+}
+
+.nav li a:hover {
+  color: #5EB69C;
+  border-bottom: 2px solid #5EB69C;
+}
+
+/* 3.3 搜索框 */
+.search {
+  position: relative;
+}
+
+.search input {
+  width: 170px;
+  height: 40px;
+  border-bottom: 2px solid #F4F4F4;
+  padding-left: 28px;
+  font-size: 16px;
+}
+
+.search input::placeholder {
+  color: #ccc;
+  font-size: 16px;
+}
+
+/* 3.4 购物车 */
+.cart i {
+  font-size: 40px;
+}
+
+.footer {
+  background-color: #f5f5f5;
+  height: 580px;
+}
+
+.footer .slogan {
+  border-bottom: 1px solid #e8e8e8;
+  height: 178px;
+}
+
+.footer .slogan ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 178px;
+}
+
+.footer .slogan ul li {
+  font-size: 28px;
+  color: #333333;
+  display: flex;
+  align-items: center;
+}
+
+.footer .slogan ul li h5 {
+  background: url(../images/sprite.png) no-repeat;
+  width: 58px;
+  height: 58px;
+  margin-right: 20px;
+}
+
+.footer .slogan ul li p {
+  font-size: 28px;
+}
+
+.footer .slogan ul li .two {
+  background-position: 0 -58px;
+}
+
+.footer .slogan ul li .three {
+  background-position: 0 -116px;
+}
+
+.footer .slogan ul li .four {
+  background-position: 0 -174px;
+}
+
+.service {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+
+.footer .service .service-left {
+  display: flex;
+  gap: 84px;
+  /* 没有设置宽度, 不能像上面一样用justify-content, 用margin或gap挤开更好 */
+}
+
+.service dl {
+  width: auto;
+  height: auto;
+}
+
+.service dt {
+  font-size: 18px;
+  color: #333333;
+  margin-bottom: 30px;
+}
+
+.service dd a {
+  font-size: 16px;
+  color: #969696;
+  line-height: 22px;
+}
+
+.service dd {
+  margin-bottom: 10.5px;
+}
+
+.service dd i {
+  color: #5EB69C;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.service .service-right ul{
+  display: flex;
+  gap: 55px;
+}
+
+.service .service-right img {
+  width: 120px;
+  height: 120px;
+}
+
+.service-right p {
+  font-size: 16px;
+  color: #969696;
+  text-align: center;
+  margin-top: 10px;  /* 为什么p可以用margin-top, 这里是块级元素呀! */
+}
+
+.copyright {
+  margin-top: 100.5px;
+  text-align: center;
+  font-size: 16px;
+  color: #A1A1A1;
+  line-height: 30px;
+}

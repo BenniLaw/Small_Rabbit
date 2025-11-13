@@ -1,0 +1,227 @@
+.entry {
+  height: 500px;
+  background-color: #F5F5F5;
+}
+
+.entry .w {
+  height: 100%;
+  background: url(../uploads/banner1.png) no-repeat center center;
+}
+
+.entry .w .category {
+  width: 250px;
+  background-color: rgba(0, 0, 0, 0.42);
+  height: 100%;
+}
+
+
+.entry .w .category li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  padding-left: 29px;
+  padding-right: 12px;
+}
+
+.entry .w .category li:hover {
+ background-color: #00BE9A ;
+}
+
+
+
+.entry .w .category p a {
+  color: #fff;
+  font-size: 14px;
+}
+
+.entry .w .category li i {
+  color: #fff;
+}
+
+
+.entry .w .category p a:first-child {
+  font-size: 16px;
+  margin-right: 14px;
+}
+
+.box-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 112px;
+}
+
+.box-hd h2 {
+  font-size: 30px;
+  color: #333333;
+}
+
+.box-hd h2 small {
+  font-size: 16px;
+  color: #A1A1A1;
+  margin-left: 30px;
+}
+
+.box-hd a {
+  font-size: 16px;
+  color: #A1A1A1;
+}
+
+.box-bd li {
+  background-color: #eef9f4;
+  height: 404px;
+  width: 304px;
+}
+
+.box-bd a {
+  display: block; /* 为了让a标签可以点击, 必须要设置为块级元素 */
+  height: 100%;
+  width: 100%;
+}
+
+.box-bd img {
+  width: 304px;
+  height: 304px;
+}
+
+.box-bd h3 {
+  font-size: 20px;
+  color: #333333;
+  padding: 0 25px;
+  margin-top: 31px;
+  margin-bottom: 15px;
+  text-align: center;
+  /* 单行溢出省略号 */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.box-bd p {
+  font-size: 22px;
+  color: #AA2113;
+  text-align: center;
+}
+
+.box-bd p small {
+  font-size: 16px;
+}
+
+.box-bd ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hot .box-bd li {
+  background-color: white;
+}
+
+/* 增加10px的高度 */
+.hot::before {
+  display: block;
+  content: "";
+  height: 10px;
+}
+
+.hot {
+  margin-bottom: 60px;
+}
+
+.head {
+  height: 102px;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.head h2 {
+  font-size: 30px;
+  color: #333333;
+}
+
+.head-right {
+  display: flex;
+  gap: 65px;
+  align-items: center;
+}
+
+.head-right .more  a{
+  font-size: 16px;
+  color: #A1A1A1;
+}
+
+.head-right ul {
+  display: flex;
+  gap: 13px;
+}
+
+.head-right ul a {
+  font-size: 16px;
+  color: #333333;
+  padding: 5px 8px;
+}
+
+.head-right ul a:hover {
+  color: white;
+  background-color: #00BE9A;
+  border-radius: 3px;
+}
+
+.body {
+  height: 610px;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+/* 设置了flex后就可以直接设置a的块属性 */
+.body .body-l {
+  height: 100%;
+  width: 248px;
+}
+
+.body .body-r {
+  height: 610px;
+  width: 968px;
+}
+
+.body .body-r ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.body .body-r ul li {
+  width: 242px;
+  height: 305px;
+  background-color: white;
+  padding: 10px 21px 0;
+}
+
+.body .body-r ul li a img {
+  margin-bottom: 10px;
+}
+
+.body .body-r ul li a h3{
+  font-size: 16px;
+}
+
+.body .body-r ul li a {
+  line-height: 19px;
+  font-size: 16px;
+}
+
+.body .body-r ul li a .price {
+  margin-top: 7px;
+  font-size: 16px;
+  color: #AF2F22;
+}
+
+/* 经验: 如果很多标签都需要用到同一种效果, 就把它写成一个类 */
+.emit {
+  /* 字数超出改成省略号 */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
